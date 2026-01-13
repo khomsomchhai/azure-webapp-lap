@@ -1,0 +1,854 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Noto Sans Khmer", sans-serif;
+}
+.header{
+    background-image: url('../images/menu_background.png');
+    width: 100%;
+    height: 700px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.navbar{
+    width: 100%;
+    height: 100px;
+    background-color:black;
+}
+.navbar .container{
+    width: 1200px;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .container .logo img{
+    width: 100px;
+    background-color: white;
+    border-radius: 100%;
+}
+.navbar .navbar-nav{
+    height: 100%;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.navbar-nav .nav-link, .sign-in{
+    text-decoration: none;
+    font-family: "Noto Sans Khmer", sans-serif;
+    font-size: 20px;
+    color:white;
+}
+.navbar-nav .nav-link:hover{
+    color: rgb(234, 168, 0);
+}
+.navbar-nav .select{
+    color: rgb(234, 168, 0);
+}
+.navbar .sign-in{
+    padding: 10px 25px;
+    border-radius: 30px;
+    background-color:rgb(246, 198, 78);
+    border:0cap;
+}
+.navbar .sign-in:hover{
+    background-color: rgb(239, 172, 2);
+    color: black;
+    transition: 0.3s;
+}
+.navbar .dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.navbar .dropdown-menu{
+    display: none;
+    position:absolute;
+    
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+    padding: 20px 10px;
+}
+.dropdown-menu .dropdown-link:hover{
+    color:rgb(255, 178, 34);
+}
+.dropdown-list{
+    width: 180px;
+    padding: 20px;
+    list-style-type: none;
+    background-color:white;
+    border-radius: 20px;
+
+}
+.dropdown .dropdown-link{
+    text-decoration: none;
+    font-family: "Noto Sans Khmer", sans-serif;
+    font-size: 20px;
+    color:black;
+    
+}
+.header .container-2{
+    width: 1200px;
+    height: 440px;
+    margin:auto;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content:center;
+    align-items:center;
+
+}
+.container-2 .col{
+    width: 100%;
+    height: 100px;
+    /* background-color: rgb(195, 127, 255); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container-2 .welcome{
+    font-size: 50px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color:white;
+}
+.container-2 .title{
+    font-size: 70px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color:rgb(255, 178, 34);
+}
+.container-2 .text{
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color:white;
+}
+
+.section{
+    width: 100%;
+    height: auto;
+    background-color: rgba(128, 128, 128, 0.858);
+    background-image: url('../images/background1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    padding-bottom: 40px;
+}
+.section .container-3{
+    width: 1200px;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    margin: auto;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+.section .container-3 .col{
+    width: 1000px;
+}
+.section img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.section .container-4{
+    width: 1200px;
+    height: 100%;
+    margin: auto;
+    /* background-color: aqua; */
+    text-align: center;
+    
+}
+.section .container-4 .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap:40px;
+}
+.section .title{
+    font-size: 50px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: rgb(255, 178, 34);
+    margin-bottom: 40px;
+}
+.section .col-2{
+    width: 373.33px;
+    /* height: 400px; */
+    /* background-color: blue; */
+    border-radius: 10px;
+    /* margin-top: 40px; */
+}
+.container-4 .card{
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    background-color: #ecececcf;
+    border-radius: 15px;
+    text-align: left;
+}
+.container-4 .card img, .section-order .card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transform: scale(1.06);
+    transition: 0.5s;
+}
+.container-4 .photo, .section-order .photo{
+    /* padding: 16px; */
+    /* background-color: #a8a8a8; */
+    border-radius: 15px;
+    overflow: hidden;
+}
+.container-4 .card-title, .section-order .card-title{
+    font-size: 30px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: black;
+    margin-top: 10px;
+}
+.container-4 .price, .section-order .price{
+    font-size: 30px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    margin-top: 10px;
+    color:black;
+}
+.container-4 .rating, .section-order .rating{
+    font-size: 20px;
+    margin-top: 10px;
+    color:rgb(255, 76, 76);
+    margin-right: 55px;
+    
+}
+.container-4 .booking, .section-order .booking{
+    padding: 10px 25px;
+    border-radius: 30px;
+    background-color:burlywood;
+    border:0cap;
+    font-size: 20px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    transition: 0.3s;
+}
+.container-4 .booking:hover, .section-order .booking:hover{
+    background-color:rgb(255, 183, 0);
+    color:white;
+}
+.container-4 .card-title:hover, .price:hover, .section-order .card-title:hover, .price:hover{
+    color:teal;
+}
+.container-4 .card img:hover, .section-order .card img:hover{
+    transform: scale(1.3);
+}
+.container-4 .more{
+    width: 1200px;
+    display: flex;
+    justify-content: right;
+    padding: 10px 0;
+}
+.more .view-more{
+    padding: 15px;
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    /* margin-top: 10px; */
+    color:black;
+    border-radius: 40px;
+    background-color:teal;
+    color: white;
+    border: none;
+}
+.more .view-more:hover{
+    background-color: rgb(255, 183, 0);
+    transition: 0.3s;
+    color: black;
+}
+.section-3{
+    width: 100%;
+    padding: 100px 0;
+    background-image: url('../images/black_background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.section-3 .container{
+    width: 1200px;
+    height: auto;
+    margin:auto;
+    /* background-color: aqua; */
+}
+.section-3 .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap:40px
+}
+.section-3 .col{
+    width: 580px;
+    height: 400px;
+    /* background-color: blue; */
+    overflow: hidden;
+    border-radius: 15px;
+}
+.section-3 .col img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+.section-3 .col img:hover{
+    transform: scale(1.06);
+    
+}
+.section-3 .title{
+    font-size: 40px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: rgb(255, 183, 0);
+    text-align: center;
+}
+.section-3 .text{
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: white;
+    text-align: left;
+    margin-top: 20px;
+    line-height: 40px;
+}
+.section-3 .feedback{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.section-3 .colu{
+    width: 280px;
+    height: 80px;
+    display: flex;
+    justify-content: left;
+    gap:10px;
+}
+.section-3 .colu img{
+    width: 80px;
+}
+.section-3 .colu img:hover{
+
+    transform: scale(1.06);
+}
+.section-3 .colu .h24{
+    background-color: white;
+    border-radius: 20px;
+}
+.footer{
+    width: 100%;
+    height: 120px;
+    background-color:rgba(0, 0, 0, 0.677);
+}
+.footer .container{
+    width: 1200px;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer .container img{
+    width: 50px;
+}
+.footer .medai-logo{
+    display: flex;
+    gap:25px;
+}
+.footer .text{
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: white;
+    transition: 0.2s;
+}
+.footer .text:hover{
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: rgb(255, 183, 0);
+}
+.section-order{
+    width: 100%;
+    /* padding: 50px 0; */
+    background-image: url('../images/background2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.bg-drink{
+    background-image: url('../images/bg_drink.jpg');
+}
+.bg-lunch{
+    background-image: url('../images/bg_lunch.avif');
+}
+.bg-dinner{
+    background-image: url('../images/bg_dinner.jpg');
+    
+}
+.backgr-dinner{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.553);
+}
+.backgr-lunch{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.334);
+}
+.backgr-drink{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.553);
+}
+.section-order .head{
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+.section-order .head .title{
+    font-size: 45px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: rgb(255, 183, 0);
+    text-align: center;
+}
+.section-order .container{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    padding: 50px 0;
+    padding-bottom: 100px;
+}
+.section-order .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.section-order .col-4{
+    width: 373.33px;
+    /* height: 400px; */
+    /* background-color: blue; */
+    border-radius: 10px;
+    /* margin-top: 40px; */
+}
+.section-order .card{
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    background-color: #ecececcf;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.section-payment{
+    width: 100%;
+    padding: 50px 0;
+    background-image: url('../images/background5.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.section-payment .container{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    
+}
+.section-payment .card{
+    width: 600px;
+    /* height: 600px; */
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+    padding: 30px;
+
+}
+.card form{
+    margin-top: 30px;
+}
+.card .form-control{
+    width: 100%;
+    padding: 16px 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    border: 1px solid gray;
+    outline: none;
+    margin-bottom: 20px;
+}
+.section-payment .title{
+    font-family: "Noto Sans Khmer", sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+.card .form-control:focus{
+    border: 2px solid rgb(100, 141, 218);
+}
+.card .btn{
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(0, 21, 255, 0.6);
+    border: none;
+    border-radius: 30px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    font-size: 20px;
+}
+.card .btn:hover{
+    background-color: rgb(0, 21, 255);
+}
+.section-payment .photo{
+    width: 100%;
+    
+}
+.section-payment img{
+    width: 100%;
+}
+
+.bg-contact{
+    width: 100%;
+    height: 400px;
+    background-image: url('../images/bg_contact.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/*  */
+.body-contact{
+    width: 100%;
+    background-image: url('../images/contactimg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* padding: 50px 0; */
+    
+}
+.body-contact .backgr{
+    background-color: rgba(0, 0, 0, 0.668);
+}
+.body-contact .container {
+    width: 1200px;
+    margin:auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.body-contact .left {
+  flex: 1;
+  text-align: center;
+}
+
+.body-contact .right {
+  flex: 1;
+  padding: 50px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 1, 0.1);
+  max-width: 700px;
+}
+
+.body-contact h2 {
+  margin-top: 0;
+  color: rgb(255, 183, 0);
+  font-size: 40px;
+  margin-bottom: 30px;
+  text-align: center;
+  
+}
+
+.body-contact p {
+  margin-bottom: 30px;
+  font-size: 20px;
+  
+}
+
+.body-contact .input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  background: #f0f4f8;
+  border-radius: 25px;
+  padding: 10px 15px;
+  
+}
+
+.body-contact .input-group i {
+  margin-right: 10px;
+  color: #555;
+}
+
+.body-contact .input-group input {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.body-contact textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  padding: 10px;
+  border: none;
+  background: #e6f5ff;
+  font-size: 16px;
+  outline: none;
+  resize: vertical;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.body-contact .checkbox {
+  margin-bottom: 15px;
+}
+
+.body-contact .checkbox label {
+  font-size: 20px;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.body-contact .checkbox a {
+  color: purple;
+  text-decoration: none;
+}
+
+.body-contact button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2da7ff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.body-contact button:hover {
+  background-color: #1890e3;
+}
+/*  */
+
+
+.aboutus-back{
+    width: 100%;
+    height: 400px;
+    background-image: url('../images/about_us.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.aboutus-back .card-back, .bg-contact .card-bg{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.668);
+    display: flex;
+    justify-content: center;
+}
+
+.aboutus-back .container, .bg-contact .container{
+    width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+.aboutus-back .title, .bg-contact .title{
+    font-size: 60px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: white;
+    text-align: center;
+}
+.sec-aboutUs{
+    width: 100%;
+    padding: 50px 0;
+    background-color: black;
+}
+.sec-aboutUs .container{
+    width: 1200px;
+    margin: auto;
+}
+.sec-aboutUs .head{
+    width: 100%;
+    margin: auto;
+    padding: 20px 0;
+}
+.sec-aboutUs .title{
+    font-size: 35px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: rgb(255, 183, 0);
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sec-aboutUs .text{
+    font-size: 25px;
+    font-family: "Noto Sans Khmer", sans-serif;
+    color: white;
+    line-height: 40px;
+}
+.sec-aboutUs .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px
+}
+.sec-aboutUs .col-4{
+    width: 580px;
+    /* height: 450px; */
+    border: 4px solid white;
+    border-radius: 15px;
+}
+.sec-aboutUs .card{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    padding: 60px;
+    
+}
+.sec-aboutUs .photo{
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+}
+.sec-aboutUs .photo img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.sec-aboutUs .name{
+    font-family: "Noto Sans Khmer", sans-serif;
+    font-size: 40px;
+    color: rgb(255, 183, 0);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.sec-aboutUs .media{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+.sec-aboutUs .media img{
+    width: 40px;
+    margin-top: 5px;
+}
+
+.form-register{
+    width: 100%;
+    background-image: url('../images/background3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.bg-regi{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.668);
+    padding: 50px 0;
+}
+.form-register .container{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 11px;
+
+}
+.form-register .card{
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 50px;
+    background: transparent;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px 1px rgba(0, 0, 0, 0.1);
+    
+}
+.form-register h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-register form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  
+}
+
+.form-register input[type="text"],
+.form-register input[type="email"],
+.form-register input[type="password"] {
+  padding: 18px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.268);
+  font-size: 20px;
+  outline: none;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.form-register .checkbox-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 17px;
+  color: #333;
+  justify-content: space-between;
+  
+}
+
+.form-register button {
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: rgba(0, 0, 255, 0.477);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.form-register button:hover {
+  background-color:blue;
+}
+
+.form-register p {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #333;
+  font-family: "Noto Sans Khmer", sans-serif;
+}
+
+.form-register a {
+  color: #000;
+  text-decoration: underline;
+}
+.form-register a:hover{
+    color: teal;
+}
+
+
+
+
+
+
+
